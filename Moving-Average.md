@@ -7,14 +7,14 @@ forecast<sub>t+k</sub> = (W<sub>t-1</sub> + W<sub>t-2</sub> + W<sub>t-3</sub> + 
 
 ### Grammar for MA:
 <p align="center">
-<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Grammar%20Images/ma.png"> </p>
+<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Grammar%20Images/smas.png"> </p>
 
 The grammar for Moving Average is shown in where _**<window_var>**_ generates the width of the window and _**<lag_var>**_ generates the lag in time series which is implemented using the shift function provided in Python’s Pandas library to forecast by substituting parameters in the above equation. 
 
 
 ### Sample Derivation Tree:
 <p align="center">
-<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20MA-1.png" height="450" width="400" align="center"></p>
+<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20ma-1.png" height="450" width="400" align="center"></p>
 
 ### Executing HES
 
