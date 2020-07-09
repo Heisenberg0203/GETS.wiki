@@ -6,5 +6,6 @@ For more details on PonyGE, visit the [official wiki page](https://github.com/Po
 
 For more details on Grammatical Evolution, visit (http://bds.ul.ie/).
 
+Below is the outline of the topics in GETS and steps to execute various algorithms of time series using Grammatical Evolution.
 
 
