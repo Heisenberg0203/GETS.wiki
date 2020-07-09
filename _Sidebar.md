@@ -1,11 +1,11 @@
-1. [Introduction] (https://github.com/Heisenberg0203/GETS/wiki/Introduction)
+ [Introduction](https://github.com/Heisenberg0203/GETS/wiki/Introduction)
 
-2. [Moving Average] (https://github.com/Heisenberg0203/GETS/wiki/Moving-Average)
+ [Moving Average](https://github.com/Heisenberg0203/GETS/wiki/Moving-Average)
 
-3. [Simple Exponential Smoothing] (https://github.com/Heisenberg0203/GETS/wiki/Simple-Exponential-Smoothing)
+ [Simple Exponential Smoothing](https://github.com/Heisenberg0203/GETS/wiki/Simple-Exponential-Smoothing)
 
-4. [Holt's Exponential Smoothing] (https://github.com/Heisenberg0203/GETS/wiki/Holt's-Exponential-Smoothing)
+ [Holt's Exponential Smoothing](https://github.com/Heisenberg0203/GETS/wiki/Holt's-Exponential-Smoothing)
 
-5. [Holt's Winter Exponential Smoothing] (https://github.com/Heisenberg0203/GETS/wiki/Holt's-Winter-Exponential-Smoothing)
+[Holt's Winter Exponential Smoothing] (https://github.com/Heisenberg0203/GETS/wiki/Holt's-Winter-Exponential-Smoothing)
 
-6. [Evolutionary Parameters] (https://github.com/Heisenberg0203/GETS/wiki/Evolutionary-Parameters)
+[Evolutionary Parameters](https://github.com/Heisenberg0203/GETS/wiki/Evolutionary-Parameters)
