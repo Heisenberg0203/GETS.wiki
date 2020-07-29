@@ -8,6 +8,8 @@
 
 [5. Holt's Winter Exponential Smoothing](https://github.com/Heisenberg0203/GETS/wiki/Holt's-Winter-Exponential-Smoothing)
 
-[6. Evolutionary Parameters](https://github.com/Heisenberg0203/GETS/wiki/Evolutionary-Parameters)
+[6. Auto-Regression](https://github.com/Heisenberg0203/GETS/wiki/Auto-Regression)
 
-[7. Execution and Results](https://github.com/Heisenberg0203/GETS/wiki/Execution-&-Results)
+[7. Evolutionary Parameters](https://github.com/Heisenberg0203/GETS/wiki/Evolutionary-Parameters)
+
+[8. Execution and Results](https://github.com/Heisenberg0203/GETS/wiki/Execution-&-Results)
