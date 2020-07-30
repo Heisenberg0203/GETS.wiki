@@ -1,7 +1,7 @@
 GETS is a Grammatical Evolution Time Series Framework built on top of PonyGE to predict forecast from time-series data using Grammatical Evolution.
 
 ## 1. Grammatical Evolution
-Grammatical Evolution or simply GE is a biologically inspired algorithm that uses evolutionary computing techniques to automatically generate computer programs [Ryan, 1998](). GE generates programs using the desired fitness function, which either needs to be minimised or maximised, depending on the application. Programs are represented using a genome, a variable-length string of codons (eight bits) and grammar is used to perform genotype to phenotype mapping from the genome.
+Grammatical Evolution or simply GE is a biologically inspired algorithm that uses evolutionary computing techniques to automatically generate computer programs [Ryan, 1998](https://www.springer.com/gp/book/9783319787169). GE generates programs using the desired fitness function, which either needs to be minimised or maximised, depending on the application. Programs are represented using a genome, a variable-length string of codons (eight bits) and grammar is used to perform genotype to phenotype mapping from the genome.
 
 ## 2. Time Series
 Time Series is a series of data points recorded at equal intervals of time. It consists of four components:
