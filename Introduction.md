@@ -23,7 +23,7 @@ GETS is specifically designed to predict the forecast from time-series data buil
 </details>
 
 # Requirements
-GETS require python version 3.7 or higher. All the requirements are provided in [requirements.txt]() file. It can be satisfied by running the following command:
+GETS require python version 3.7 or higher. All the requirements are provided in [requirements.txt](https://github.com/Heisenberg0203/GETS/blob/master/requirements.txt) file. It can be satisfied by running the following command:
 
 `pip3 install -r requirements.txt `
 
