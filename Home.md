@@ -32,3 +32,14 @@ GETS is completed under the supervision of Prof. Conor Ryan who invented Grammat
 3. Meghana Kshirsagar: Postdoctoral Researcher, BDS
 4. Prof. Conor Ryan: Director, BDS.
 
+### In Collabaration With
+
+Biocomputing and Developmental Systems Lab
+
+### Supported By
+
+
+|LERO|SFI|University of Limerick|
+|:---------:|:---------:|:--------:|
+|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/Lero.jpg" height="100" width="200" align="center">|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/sfi.jpg" height="100" width="200" align="center">|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/ul.png" height="100" width="200" align="center">|
+
