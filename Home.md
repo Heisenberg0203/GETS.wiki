@@ -34,12 +34,33 @@ GETS is completed under the supervision of Prof. Conor Ryan who invented Grammat
 
 ### In Collabaration With
 
-Biocomputing and Developmental Systems Lab
+
+<table align="center" role="table">
+<thead>
+<tr>
+<th align="center">Biocomputing and Developmental Systems Lab</th>
+<th align="center"><img src="https://github.com/Heisenberg0203/GETS/raw/master/Images/logos/bds.png" align="center"></th>
+
+</tr>
+</thead>
+</table>
 
 ### Supported By
 
-
-|LERO|SFI|University of Limerick|
-|:---------:|:---------:|:--------:|
-|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/Lero.jpg" height="100" width="200" align="center">|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/sfi.jpg" height="100" width="200" align="center">|<img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/logos/ul.png" height="100" width="200" align="center">|
+<table align="center" role="table">
+<thead>
+<tr>
+<th align="center">LERO</th>
+<th align="center">SFI</th>
+<th align="center">University of Limerick</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><p align="center"><img src="https://github.com/Heisenberg0203/GETS/raw/master/Images/logos/Lero.jpg" height="200" width="300" align="center"></p></td>
+<td align="center"><p align="center"><img src="https://github.com/Heisenberg0203/GETS/raw/master/Images/logos/sfi.jpg" height="200" width="300" align="center"></p></td>
+<td align="center"><p align="center"><img src="https://github.com/Heisenberg0203/GETS/raw/master/Images/logos/ul.png" height="200" width="300" align="center"></p></td>
+</tr>
+</tbody>
+</table>
 
