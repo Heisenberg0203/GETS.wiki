@@ -16,10 +16,10 @@ The grammar for Moving Average is shown in where _**<window_var>**_ generates th
 <p align="center">
 <img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20ma-1.png" height="450" width="400" align="center"></p>
 
-### Executing MA
+### Executing MA ( Please ensure that you are in src folder)
 
-`python src/ponyge.py --parameters gets/ma.txt`
+`python ponyge.py --parameters gets/sma.txt`
 
 By default it runs on _Daily Waste Generated_ dataset. Command to run on the custom dataset:
 
-`python src/ponyge.py --parameters gets/ma.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
+`python ponyge.py --parameters gets/sma.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
