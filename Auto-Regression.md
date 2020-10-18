@@ -16,12 +16,12 @@ This grammar generates values for each of <intercept>, <constant> and <lag>. The
 <p align="center">
 <img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20AR-1.png" height="450" width="400" align="center"></p>
 
-### Executing AR
-
-`python src/ponyge.py --parameters gets/ar.txt`
+### Executing AR (Please make sure that you are in src folder)
+ 
+`python ponyge.py --parameters gets/ar.txt`
 
 By default it runs on _Daily Waste Generated_ dataset. Command to run on the custom dataset:
 
-`python src/ponyge.py --parameters gets/ar.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
+`python ponyge.py --parameters gets/ar.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
 
 > Please make sure that your dataset has rows more than 365, or else it will derive relation with itself. If the dataset doesn't contain more than 365 instances, please change the lag variable in grammar file to avoid wrong inferences.
