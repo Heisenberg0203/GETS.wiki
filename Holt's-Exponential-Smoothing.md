@@ -30,10 +30,10 @@ and step are derived through _**alpha_var**_, _**beta_var**_ and _**step_var**_ 
 <p align="center">
 <img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20DES-1.png" height="450" width="400" align="center"></p>
 
-### Executing HES
+### Executing HES (Please make sure that you are in src folder)
 
-`python src/ponyge.py --parameters gets/des.txt`
+`python ponyge.py --parameters gets/des.txt`
 
 By default it runs on _Daily Waste Generated_ dataset. Command to run on the custom dataset:
 
-`python src/ponyge.py --parameters gets/des.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
+`python ponyge.py --parameters gets/des.txt --dataset_train path_to_traindataset --dataset_test path_to_testdataset`.
