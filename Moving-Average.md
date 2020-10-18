@@ -16,7 +16,7 @@ The grammar for Moving Average is shown in where _**<window_var>**_ generates th
 <p align="center">
 <img src="https://github.com/Heisenberg0203/GETS/blob/master/Images/Final%20Derivation%20Trees/derivation%20tree%20ma-1.png" height="450" width="400" align="center"></p>
 
-### Executing HES
+### Executing MA
 
 `python src/ponyge.py --parameters gets/ma.txt`
 
