@@ -1,4 +1,4 @@
-### Executing GETS
+### Executing GETS (Please make sure that you are in src folder)
 
 `python ponyge.py --parameters path_to_parameter_file.`
 
